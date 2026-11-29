@@ -15,20 +15,20 @@
     "redditUsername": "",
     "discordUsername": "",
     "calendlyUrl": "",
-    "totalPoints": 32677,
+    "totalPoints": 32709,
     "displayedCertificateTypes": [],
     "badgesNumber": 51,
-    "completedRoomsNumber": 368,
-    "streak": 833,
-    "largestStreak": 833,
-    "rank": 12820,
+    "completedRoomsNumber": 369,
+    "streak": 839,
+    "largestStreak": 839,
+    "rank": 12874,
     "topPercentage": 1,
     "isInTopTenPercent": true,
     "badgeImageURL": "https://tryhackme-badges.s3.amazonaws.com/kOaDT.png",
     "userRole": "professional",
     "leagueTier": "gold",
     "capabilityScore": {
-      "value": 61.24,
+      "value": 66.62511591927696,
       "pov": "blue"
     },
     "isPrivateProfile": false,
@@ -1664,24 +1664,6 @@
           "Red teaming",
           "Vulnerability analysis",
           "Penetration testing"
-        ]
-      },
-      {
-        "_id": "60f713670db92000481e4ee5",
-        "title": "Junior Security Analyst Intro",
-        "code": "jrsecanalystintrouxo",
-        "description": "Play through a day in the life of a Security Analyst and experience their everyday duties.",
-        "imageURL": "https://cdn-images.tryhackme.com/room-icons/678ecc92c80aa206339f0f23-1762187304976",
-        "difficulty": "easy",
-        "freeToUse": true,
-        "type": "walkthrough",
-        "timeToComplete": 15,
-        "povTags": [
-          "Blue"
-        ],
-        "technologyTags": [
-          "Security analysis",
-          "Security operations"
         ]
       },
       {
@@ -4668,6 +4650,17 @@
           "nc",
           "Exploitation"
         ]
+      },
+      {
+        "_id": "6a6b1f9cafa2b2128945d5c8",
+        "title": "Security Analyst Intro",
+        "code": "securityanalystintroda",
+        "description": "Enter the Security Operations Centre environment to discover the roles and responsibilities of a defensive security team and experience a day in the life of Security Analyst.",
+        "imageURL": "https://cdn-images.tryhackme.com/room-icons/5de96d9ca744773ea7ef8c00-1785914632703",
+        "difficulty": "easy",
+        "freeToUse": true,
+        "type": "walkthrough",
+        "timeToComplete": 15
       },
       {
         "_id": "5c7d676b90238128a41bb61a",
@@ -7831,10 +7824,21 @@
           "Hashcat",
           "Digital forensics"
         ]
+      },
+      {
+        "_id": "6a9fe288fe6572eed9abe645",
+        "title": "Careers in Cyber",
+        "code": "careersincybersnwtz",
+        "description": "Discover the perks and your place within Cyber Security.",
+        "imageURL": "https://cdn-images.tryhackme.com/room-icons/8e875a7b45d0b70c5f7f6f8adbbf2794c0bfcd4858fa3bf4481dfffe4da7b56e.5de96d9ca744773ea7ef8c00-1782818141370",
+        "difficulty": "easy",
+        "freeToUse": true,
+        "type": "walkthrough",
+        "timeToComplete": 10
       }
     ],
-    "totalDocs": 368,
-    "limit": 368,
+    "totalDocs": 369,
+    "limit": 369,
     "page": 1,
     "totalPages": 1,
     "nextPage": null,
@@ -7843,5 +7847,5 @@
     "hasPrevPage": false,
     "hasNextPage": false
   },
-  "_fetchedAt": "2026-11-23T15:46:53.608Z"
+  "_fetchedAt": "2026-11-29T17:27:41.301Z"
 }

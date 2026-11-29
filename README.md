@@ -126,7 +126,7 @@
 
 | Global Rank | Top | Streak |
 |-------------|-----|--------|
-| #12820 | 1% | 833 days |
+| #12874 | 1% | 839 days |
 
 </details>
 <!-- THM_STATS_END -->
@@ -193,7 +193,7 @@
 
 <!-- THM_ROOMS_START -->
 <details>
-<summary><b>TryHackMe Completed Rooms (368)</b></summary>
+<summary><b>TryHackMe Completed Rooms (369)</b></summary>
 <br>
 
 | # | Room | Difficulty |
@@ -253,151 +253,151 @@
 | 53 | [Content Discovery](https://tryhackme.com/room/contentdiscovery) | easy |
 | 54 | [Subdomain Enumeration](https://tryhackme.com/room/subdomainenumeration) | easy |
 | 55 | [Authentication Bypass](https://tryhackme.com/room/authenticationbypass) | easy |
-| 56 | [Junior Security Analyst Intro](https://tryhackme.com/room/jrsecanalystintrouxo) | easy |
-| 57 | [Passive Reconnaissance](https://tryhackme.com/room/passiverecon) | easy |
-| 58 | [Active Reconnaissance](https://tryhackme.com/room/activerecon) | easy |
-| 59 | [Nmap Live Host Discovery](https://tryhackme.com/room/nmap01) | medium |
-| 60 | [Nmap Basic Port Scans](https://tryhackme.com/room/nmap02) | easy |
-| 61 | [Nmap Advanced Port Scans](https://tryhackme.com/room/nmap03) | medium |
-| 62 | [Metasploit: Introduction ](https://tryhackme.com/room/metasploitintro) | easy |
-| 63 | [IDOR](https://tryhackme.com/room/idor) | easy |
-| 64 | [Vulnerabilities 101](https://tryhackme.com/room/vulnerabilities101) | easy |
-| 65 | [Metasploit: Meterpreter](https://tryhackme.com/room/meterpreter) | easy |
-| 66 | [Intro to SSRF](https://tryhackme.com/room/ssrfqi) | easy |
-| 67 | [Pyramid Of Pain ](https://tryhackme.com/room/pyramidofpainax) | easy |
-| 68 | [Intro to Cross-site Scripting](https://tryhackme.com/room/xss) | easy |
-| 69 | [Nmap Post Port Scans](https://tryhackme.com/room/nmap04) | medium |
-| 70 | [Cyber Kill Chain ](https://tryhackme.com/room/cyberkillchainzmt) | easy |
-| 71 | [Diamond Model](https://tryhackme.com/room/diamondmodelrmuwwg42) | easy |
-| 72 | [Vulnerability Capstone](https://tryhackme.com/room/vulnerabilitycapstone) | easy |
-| 73 | [Exploit Vulnerabilities](https://tryhackme.com/room/exploitingavulnerabilityv2) | easy |
-| 74 | [Protocols and Servers](https://tryhackme.com/room/protocolsandservers) | easy |
-| 75 | [SQL Injection](https://tryhackme.com/room/sqlinjectionlm) | medium |
-| 76 | [Command Injection](https://tryhackme.com/room/oscommandinjection) | easy |
-| 77 | [Net Sec Challenge](https://tryhackme.com/room/netsecchallenge) | easy |
-| 78 | [File Inclusion](https://tryhackme.com/room/fileinc) | medium |
-| 79 | [Protocols and Servers 2](https://tryhackme.com/room/protocolsandservers2) | medium |
-| 80 | [Intro to Digital Forensics](https://tryhackme.com/room/introdigitalforensics) | easy |
-| 81 | [Introduction to DevSecOps](https://tryhackme.com/room/introductiontodevsecops) | medium |
-| 82 | [Operating System Security](https://tryhackme.com/room/operatingsystemsecurity) | easy |
-| 83 | [Lo-Fi](https://tryhackme.com/room/lofi) | easy |
-| 84 | [Network Security](https://tryhackme.com/room/intronetworksecurity) | easy |
-| 85 | [Web Application Security](https://tryhackme.com/room/introwebapplicationsecurity) | easy |
-| 86 | [Unified Kill Chain](https://tryhackme.com/room/unifiedkillchain) | easy |
-| 87 | [SSDLC](https://tryhackme.com/room/securesdlc) | medium |
-| 88 | [Security Operations](https://tryhackme.com/room/securityoperations) | easy |
-| 89 | [Careers in Cyber](https://tryhackme.com/room/careersincyber) | info |
-| 90 | [Windows Privilege Escalation](https://tryhackme.com/room/windowsprivesc20) | medium |
-| 91 | [Wireshark: The Basics](https://tryhackme.com/room/wiresharkthebasics) | easy |
-| 92 | [Intro to Cyber Threat Intel](https://tryhackme.com/room/cyberthreatintel) | easy |
-| 93 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | easy |
-| 94 | [Active Directory Basics](https://tryhackme.com/room/winadbasics) | easy |
-| 95 | [Microsoft Windows Hardening](https://tryhackme.com/room/microsoftwindowshardening) | easy |
-| 96 | [Security Principles](https://tryhackme.com/room/securityprinciples) | easy |
-| 97 | [Secure Network Architecture](https://tryhackme.com/room/introtosecurityarchitecture) | medium |
-| 98 | [Active Directory Hardening](https://tryhackme.com/room/activedirectoryhardening) | medium |
-| 99 | [Introduction to Cryptography](https://tryhackme.com/room/cryptographyintro) | medium |
-| 100 | [Network Security Protocols](https://tryhackme.com/room/networksecurityprotocols) | medium |
-| 101 | [OWASP API Security Top 10 - 2](https://tryhackme.com/room/owaspapisecuritytop10d0) | medium |
-| 102 | [OWASP API Security Top 10 - 1](https://tryhackme.com/room/owaspapisecuritytop105w) | medium |
-| 103 | [Intro to Cloud Security](https://tryhackme.com/room/introductiontocloudsecurityc6) | easy |
-| 104 | [Linux System Hardening](https://tryhackme.com/room/linuxsystemhardening) | medium |
-| 105 | [Virtualization and Containers](https://tryhackme.com/room/virtualizationandcontainers) | easy |
-| 106 | [Vulnerability Management](https://tryhackme.com/room/vulnerabilitymanagementkj) | medium |
-| 107 | [DAST](https://tryhackme.com/room/dastzap) | medium |
-| 108 | [Weaponizing Vulnerabilities](https://tryhackme.com/room/weaponizingvulnerabilities) | medium |
-| 109 | [Identity and Access Management](https://tryhackme.com/room/iaaaidm) | easy |
-| 110 | [Network Device Hardening](https://tryhackme.com/room/networkdevicehardening) | medium |
-| 111 | [Threat Modelling](https://tryhackme.com/room/threatmodelling) | medium |
-| 112 | [Governance & Regulation](https://tryhackme.com/room/cybergovernanceregulation) | easy |
-| 113 | [Mother's Secret](https://tryhackme.com/room/codeanalysis) | easy |
-| 114 | [Security Engineer Intro](https://tryhackme.com/room/securityengineerintro) | easy |
-| 115 | [SAST](https://tryhackme.com/room/sast) | medium |
-| 116 | [Risk Management](https://tryhackme.com/room/seriskmanagement) | easy |
-| 117 | [Logging for Accountability](https://tryhackme.com/room/loggingforaccountability) | easy |
-| 118 | [Traverse](https://tryhackme.com/room/traverse) | easy |
-| 119 | [Auditing and Monitoring](https://tryhackme.com/room/auditingandmonitoringse) | easy |
-| 120 | [Intro to IR and IM](https://tryhackme.com/room/introtoirandim) | easy |
-| 121 | [Becoming a First Responder](https://tryhackme.com/room/becomingafirstresponder) | info |
-| 122 | [Cyber Crisis Management](https://tryhackme.com/room/cybercrisismanagement) | easy |
-| 123 | [W1seGuy](https://tryhackme.com/room/w1seguy) | easy |
-| 124 | [Burp Suite: The Basics](https://tryhackme.com/room/burpsuitebasics) | info |
-| 125 | [Burp Suite: Repeater](https://tryhackme.com/room/burpsuiterepeater) | info |
-| 126 | [Burp Suite: Intruder](https://tryhackme.com/room/burpsuiteintruder) | medium |
-| 127 | [Burp Suite: Other Modules](https://tryhackme.com/room/burpsuiteom) | easy |
-| 128 | [Burp Suite: Extensions](https://tryhackme.com/room/burpsuiteextensions) | easy |
-| 129 | [Eviction](https://tryhackme.com/room/eviction) | easy |
-| 130 | [Summit](https://tryhackme.com/room/summit) | easy |
-| 131 | [Light](https://tryhackme.com/room/lightroom) | easy |
-| 132 | [HTTP Request Smuggling](https://tryhackme.com/room/httprequestsmuggling) | easy |
-| 133 | [SSRF](https://tryhackme.com/room/ssrfhr) | medium |
-| 134 | [The Sticker Shop](https://tryhackme.com/room/thestickershop) | easy |
-| 135 | [File Inclusion, Path Traversal](https://tryhackme.com/room/filepathtraversal) | medium |
-| 136 | [CSRF](https://tryhackme.com/room/csrfV2) | medium |
-| 137 | [XSS](https://tryhackme.com/room/axss) | easy |
-| 138 | [CORS & SOP](https://tryhackme.com/room/corsandsop) | easy |
-| 139 | [Prototype Pollution](https://tryhackme.com/room/prototypepollution) | medium |
-| 140 | [Snyk Open Source](https://tryhackme.com/room/snykopensource) | easy |
-| 141 | [Include](https://tryhackme.com/room/include) | medium |
-| 142 | [Moniker Link (CVE-2024-21413)](https://tryhackme.com/room/monikerlink) | easy |
-| 143 | [Snyk Code](https://tryhackme.com/room/snykcode) | easy |
-| 144 | [Race Conditions](https://tryhackme.com/room/raceconditionsattacks) | medium |
-| 145 | [LDAP Injection](https://tryhackme.com/room/ldapinjection) | easy |
-| 146 | [Whats Your Name?](https://tryhackme.com/room/whatsyourname) | medium |
-| 147 | [DOM-Based Attacks](https://tryhackme.com/room/dombasedattacks) | easy |
-| 148 | [XXE Injection](https://tryhackme.com/room/xxeinjection) | medium |
-| 149 | [Insecure Deserialisation](https://tryhackme.com/room/insecuredeserialisation) | medium |
-| 150 | [Windows Command Line](https://tryhackme.com/room/windowscommandline) | easy |
-| 151 | [Search Skills](https://tryhackme.com/room/searchskills) | easy |
-| 152 | [Server-side Template Injection](https://tryhackme.com/room/serversidetemplateinjection) | medium |
-| 153 | [JWT Security](https://tryhackme.com/room/jwtsecurity) | easy |
-| 154 | [Nmap: The Basics](https://tryhackme.com/room/nmap) | easy |
-| 155 | [Networking Concepts](https://tryhackme.com/room/networkingconcepts) | easy |
-| 156 | [Tcpdump: The Basics](https://tryhackme.com/room/tcpdump) | easy |
-| 157 | [Networking Essentials](https://tryhackme.com/room/networkingessentials) | easy |
-| 158 | [Networking Core Protocols](https://tryhackme.com/room/networkingcoreprotocols) | easy |
-| 159 | [Networking Secure Protocols](https://tryhackme.com/room/networkingsecureprotocols) | easy |
-| 160 | [Advanced SQL Injection](https://tryhackme.com/room/advancedsqlinjection) | medium |
-| 161 | [Incident Response Fundamentals](https://tryhackme.com/room/incidentresponsefundamentals) | easy |
-| 162 | [ORM Injection](https://tryhackme.com/room/orminjection) | medium |
-| 163 | [NoSQL Injection](https://tryhackme.com/room/nosqlinjectiontutorial) | easy |
-| 164 | [Logs Fundamentals](https://tryhackme.com/room/logsfundamentals) | easy |
-| 165 | [Enumeration & Brute Force](https://tryhackme.com/room/enumerationbruteforce) | easy |
-| 166 | [SOC Fundamentals](https://tryhackme.com/room/socfundamentals) | easy |
-| 167 | [Digital Forensics Fundamentals](https://tryhackme.com/room/digitalforensicsfundamentals) | easy |
-| 168 | [Session Management](https://tryhackme.com/room/sessionmanagement) | easy |
-| 169 | [Injectics](https://tryhackme.com/room/injectics) | medium |
-| 170 | [Firewall Fundamentals](https://tryhackme.com/room/firewallfundamentals) | easy |
-| 171 | [OAuth Vulnerabilities](https://tryhackme.com/room/oauthvulnerabilities) | medium |
-| 172 | [IDS Fundamentals](https://tryhackme.com/room/idsfundamentals) | easy |
-| 173 | [Multi-Factor Authentication](https://tryhackme.com/room/multifactorauthentications) | easy |
-| 174 | [Vulnerability Scanner Overview](https://tryhackme.com/room/vulnerabilityscanneroverview) | easy |
-| 175 | [Hammer](https://tryhackme.com/room/hammer) | medium |
-| 176 | [CyberChef: The Basics](https://tryhackme.com/room/cyberchefbasics) | easy |
-| 177 | [Public Key Cryptography Basics](https://tryhackme.com/room/publickeycrypto) | easy |
-| 178 | [Cryptography Basics](https://tryhackme.com/room/cryptographybasics) | easy |
-| 179 | [Hashing Basics](https://tryhackme.com/room/hashingbasics) | easy |
-| 180 | [CAPA: The Basics](https://tryhackme.com/room/capabasics) | easy |
-| 181 | [Windows PowerShell](https://tryhackme.com/room/windowspowershell) | easy |
-| 182 | [FlareVM: Arsenal of Tools](https://tryhackme.com/room/flarevmarsenaloftools) | easy |
-| 183 | [REMnux: Getting Started](https://tryhackme.com/room/remnuxgettingstarted) | easy |
-| 184 | [Linux Shells](https://tryhackme.com/room/linuxshells) | easy |
-| 185 | [Insecure Randomness](https://tryhackme.com/room/insecurerandomness) | easy |
-| 186 | [Gobuster: The Basics](https://tryhackme.com/room/gobusterthebasics) | easy |
-| 187 | [Training Impact on Teams](https://tryhackme.com/room/training) | info |
-| 188 | [SQLMap: The Basics](https://tryhackme.com/room/sqlmapthebasics) | easy |
-| 189 | [Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024) | easy |
-| 190 | [JavaScript Essentials](https://tryhackme.com/room/javascriptessentials) | easy |
-| 191 | [Web Application Basics](https://tryhackme.com/room/webapplicationbasics) | easy |
-| 192 | [SQL Fundamentals](https://tryhackme.com/room/sqlfundamentals) | easy |
-| 193 | [Shells Overview](https://tryhackme.com/room/shellsoverview) | easy |
-| 194 | [Breaking Crypto the Simple Way](https://tryhackme.com/room/breakingcryptothesimpleway) | easy |
-| 195 | [Erlang/OTP SSH: CVE-2025-32433](https://tryhackme.com/room/erlangotpsshcve202532433) | easy |
-| 196 | [Writing Pentest Reports](https://tryhackme.com/room/writingpentestreports) | easy |
-| 197 | [Cipher's Secret Message](https://tryhackme.com/room/hfb1cipherssecretmessage) | easy |
-| 198 | [Evil-GPT](https://tryhackme.com/room/hfb1evilgpt) | easy |
-| 199 | [Evil-GPT v2](https://tryhackme.com/room/hfb1evilgptv2) | easy |
-| 200 | [Roundcube: CVE-2025-49113](https://tryhackme.com/room/roundcubecve202549113) | easy |
+| 56 | [Passive Reconnaissance](https://tryhackme.com/room/passiverecon) | easy |
+| 57 | [Active Reconnaissance](https://tryhackme.com/room/activerecon) | easy |
+| 58 | [Nmap Live Host Discovery](https://tryhackme.com/room/nmap01) | medium |
+| 59 | [Nmap Basic Port Scans](https://tryhackme.com/room/nmap02) | easy |
+| 60 | [Nmap Advanced Port Scans](https://tryhackme.com/room/nmap03) | medium |
+| 61 | [Metasploit: Introduction ](https://tryhackme.com/room/metasploitintro) | easy |
+| 62 | [IDOR](https://tryhackme.com/room/idor) | easy |
+| 63 | [Vulnerabilities 101](https://tryhackme.com/room/vulnerabilities101) | easy |
+| 64 | [Metasploit: Meterpreter](https://tryhackme.com/room/meterpreter) | easy |
+| 65 | [Intro to SSRF](https://tryhackme.com/room/ssrfqi) | easy |
+| 66 | [Pyramid Of Pain ](https://tryhackme.com/room/pyramidofpainax) | easy |
+| 67 | [Intro to Cross-site Scripting](https://tryhackme.com/room/xss) | easy |
+| 68 | [Nmap Post Port Scans](https://tryhackme.com/room/nmap04) | medium |
+| 69 | [Cyber Kill Chain ](https://tryhackme.com/room/cyberkillchainzmt) | easy |
+| 70 | [Diamond Model](https://tryhackme.com/room/diamondmodelrmuwwg42) | easy |
+| 71 | [Vulnerability Capstone](https://tryhackme.com/room/vulnerabilitycapstone) | easy |
+| 72 | [Exploit Vulnerabilities](https://tryhackme.com/room/exploitingavulnerabilityv2) | easy |
+| 73 | [Protocols and Servers](https://tryhackme.com/room/protocolsandservers) | easy |
+| 74 | [SQL Injection](https://tryhackme.com/room/sqlinjectionlm) | medium |
+| 75 | [Command Injection](https://tryhackme.com/room/oscommandinjection) | easy |
+| 76 | [Net Sec Challenge](https://tryhackme.com/room/netsecchallenge) | easy |
+| 77 | [File Inclusion](https://tryhackme.com/room/fileinc) | medium |
+| 78 | [Protocols and Servers 2](https://tryhackme.com/room/protocolsandservers2) | medium |
+| 79 | [Intro to Digital Forensics](https://tryhackme.com/room/introdigitalforensics) | easy |
+| 80 | [Introduction to DevSecOps](https://tryhackme.com/room/introductiontodevsecops) | medium |
+| 81 | [Operating System Security](https://tryhackme.com/room/operatingsystemsecurity) | easy |
+| 82 | [Lo-Fi](https://tryhackme.com/room/lofi) | easy |
+| 83 | [Network Security](https://tryhackme.com/room/intronetworksecurity) | easy |
+| 84 | [Web Application Security](https://tryhackme.com/room/introwebapplicationsecurity) | easy |
+| 85 | [Unified Kill Chain](https://tryhackme.com/room/unifiedkillchain) | easy |
+| 86 | [SSDLC](https://tryhackme.com/room/securesdlc) | medium |
+| 87 | [Security Operations](https://tryhackme.com/room/securityoperations) | easy |
+| 88 | [Careers in Cyber](https://tryhackme.com/room/careersincyber) | info |
+| 89 | [Windows Privilege Escalation](https://tryhackme.com/room/windowsprivesc20) | medium |
+| 90 | [Wireshark: The Basics](https://tryhackme.com/room/wiresharkthebasics) | easy |
+| 91 | [Intro to Cyber Threat Intel](https://tryhackme.com/room/cyberthreatintel) | easy |
+| 92 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | easy |
+| 93 | [Active Directory Basics](https://tryhackme.com/room/winadbasics) | easy |
+| 94 | [Microsoft Windows Hardening](https://tryhackme.com/room/microsoftwindowshardening) | easy |
+| 95 | [Security Principles](https://tryhackme.com/room/securityprinciples) | easy |
+| 96 | [Secure Network Architecture](https://tryhackme.com/room/introtosecurityarchitecture) | medium |
+| 97 | [Active Directory Hardening](https://tryhackme.com/room/activedirectoryhardening) | medium |
+| 98 | [Introduction to Cryptography](https://tryhackme.com/room/cryptographyintro) | medium |
+| 99 | [Network Security Protocols](https://tryhackme.com/room/networksecurityprotocols) | medium |
+| 100 | [OWASP API Security Top 10 - 2](https://tryhackme.com/room/owaspapisecuritytop10d0) | medium |
+| 101 | [OWASP API Security Top 10 - 1](https://tryhackme.com/room/owaspapisecuritytop105w) | medium |
+| 102 | [Intro to Cloud Security](https://tryhackme.com/room/introductiontocloudsecurityc6) | easy |
+| 103 | [Linux System Hardening](https://tryhackme.com/room/linuxsystemhardening) | medium |
+| 104 | [Virtualization and Containers](https://tryhackme.com/room/virtualizationandcontainers) | easy |
+| 105 | [Vulnerability Management](https://tryhackme.com/room/vulnerabilitymanagementkj) | medium |
+| 106 | [DAST](https://tryhackme.com/room/dastzap) | medium |
+| 107 | [Weaponizing Vulnerabilities](https://tryhackme.com/room/weaponizingvulnerabilities) | medium |
+| 108 | [Identity and Access Management](https://tryhackme.com/room/iaaaidm) | easy |
+| 109 | [Network Device Hardening](https://tryhackme.com/room/networkdevicehardening) | medium |
+| 110 | [Threat Modelling](https://tryhackme.com/room/threatmodelling) | medium |
+| 111 | [Governance & Regulation](https://tryhackme.com/room/cybergovernanceregulation) | easy |
+| 112 | [Mother's Secret](https://tryhackme.com/room/codeanalysis) | easy |
+| 113 | [Security Engineer Intro](https://tryhackme.com/room/securityengineerintro) | easy |
+| 114 | [SAST](https://tryhackme.com/room/sast) | medium |
+| 115 | [Risk Management](https://tryhackme.com/room/seriskmanagement) | easy |
+| 116 | [Logging for Accountability](https://tryhackme.com/room/loggingforaccountability) | easy |
+| 117 | [Traverse](https://tryhackme.com/room/traverse) | easy |
+| 118 | [Auditing and Monitoring](https://tryhackme.com/room/auditingandmonitoringse) | easy |
+| 119 | [Intro to IR and IM](https://tryhackme.com/room/introtoirandim) | easy |
+| 120 | [Becoming a First Responder](https://tryhackme.com/room/becomingafirstresponder) | info |
+| 121 | [Cyber Crisis Management](https://tryhackme.com/room/cybercrisismanagement) | easy |
+| 122 | [W1seGuy](https://tryhackme.com/room/w1seguy) | easy |
+| 123 | [Burp Suite: The Basics](https://tryhackme.com/room/burpsuitebasics) | info |
+| 124 | [Burp Suite: Repeater](https://tryhackme.com/room/burpsuiterepeater) | info |
+| 125 | [Burp Suite: Intruder](https://tryhackme.com/room/burpsuiteintruder) | medium |
+| 126 | [Burp Suite: Other Modules](https://tryhackme.com/room/burpsuiteom) | easy |
+| 127 | [Burp Suite: Extensions](https://tryhackme.com/room/burpsuiteextensions) | easy |
+| 128 | [Eviction](https://tryhackme.com/room/eviction) | easy |
+| 129 | [Summit](https://tryhackme.com/room/summit) | easy |
+| 130 | [Light](https://tryhackme.com/room/lightroom) | easy |
+| 131 | [HTTP Request Smuggling](https://tryhackme.com/room/httprequestsmuggling) | easy |
+| 132 | [SSRF](https://tryhackme.com/room/ssrfhr) | medium |
+| 133 | [The Sticker Shop](https://tryhackme.com/room/thestickershop) | easy |
+| 134 | [File Inclusion, Path Traversal](https://tryhackme.com/room/filepathtraversal) | medium |
+| 135 | [CSRF](https://tryhackme.com/room/csrfV2) | medium |
+| 136 | [XSS](https://tryhackme.com/room/axss) | easy |
+| 137 | [CORS & SOP](https://tryhackme.com/room/corsandsop) | easy |
+| 138 | [Prototype Pollution](https://tryhackme.com/room/prototypepollution) | medium |
+| 139 | [Snyk Open Source](https://tryhackme.com/room/snykopensource) | easy |
+| 140 | [Include](https://tryhackme.com/room/include) | medium |
+| 141 | [Moniker Link (CVE-2024-21413)](https://tryhackme.com/room/monikerlink) | easy |
+| 142 | [Snyk Code](https://tryhackme.com/room/snykcode) | easy |
+| 143 | [Race Conditions](https://tryhackme.com/room/raceconditionsattacks) | medium |
+| 144 | [LDAP Injection](https://tryhackme.com/room/ldapinjection) | easy |
+| 145 | [Whats Your Name?](https://tryhackme.com/room/whatsyourname) | medium |
+| 146 | [DOM-Based Attacks](https://tryhackme.com/room/dombasedattacks) | easy |
+| 147 | [XXE Injection](https://tryhackme.com/room/xxeinjection) | medium |
+| 148 | [Insecure Deserialisation](https://tryhackme.com/room/insecuredeserialisation) | medium |
+| 149 | [Windows Command Line](https://tryhackme.com/room/windowscommandline) | easy |
+| 150 | [Search Skills](https://tryhackme.com/room/searchskills) | easy |
+| 151 | [Server-side Template Injection](https://tryhackme.com/room/serversidetemplateinjection) | medium |
+| 152 | [JWT Security](https://tryhackme.com/room/jwtsecurity) | easy |
+| 153 | [Nmap: The Basics](https://tryhackme.com/room/nmap) | easy |
+| 154 | [Networking Concepts](https://tryhackme.com/room/networkingconcepts) | easy |
+| 155 | [Tcpdump: The Basics](https://tryhackme.com/room/tcpdump) | easy |
+| 156 | [Networking Essentials](https://tryhackme.com/room/networkingessentials) | easy |
+| 157 | [Networking Core Protocols](https://tryhackme.com/room/networkingcoreprotocols) | easy |
+| 158 | [Networking Secure Protocols](https://tryhackme.com/room/networkingsecureprotocols) | easy |
+| 159 | [Advanced SQL Injection](https://tryhackme.com/room/advancedsqlinjection) | medium |
+| 160 | [Incident Response Fundamentals](https://tryhackme.com/room/incidentresponsefundamentals) | easy |
+| 161 | [ORM Injection](https://tryhackme.com/room/orminjection) | medium |
+| 162 | [NoSQL Injection](https://tryhackme.com/room/nosqlinjectiontutorial) | easy |
+| 163 | [Logs Fundamentals](https://tryhackme.com/room/logsfundamentals) | easy |
+| 164 | [Enumeration & Brute Force](https://tryhackme.com/room/enumerationbruteforce) | easy |
+| 165 | [SOC Fundamentals](https://tryhackme.com/room/socfundamentals) | easy |
+| 166 | [Digital Forensics Fundamentals](https://tryhackme.com/room/digitalforensicsfundamentals) | easy |
+| 167 | [Session Management](https://tryhackme.com/room/sessionmanagement) | easy |
+| 168 | [Injectics](https://tryhackme.com/room/injectics) | medium |
+| 169 | [Firewall Fundamentals](https://tryhackme.com/room/firewallfundamentals) | easy |
+| 170 | [OAuth Vulnerabilities](https://tryhackme.com/room/oauthvulnerabilities) | medium |
+| 171 | [IDS Fundamentals](https://tryhackme.com/room/idsfundamentals) | easy |
+| 172 | [Multi-Factor Authentication](https://tryhackme.com/room/multifactorauthentications) | easy |
+| 173 | [Vulnerability Scanner Overview](https://tryhackme.com/room/vulnerabilityscanneroverview) | easy |
+| 174 | [Hammer](https://tryhackme.com/room/hammer) | medium |
+| 175 | [CyberChef: The Basics](https://tryhackme.com/room/cyberchefbasics) | easy |
+| 176 | [Public Key Cryptography Basics](https://tryhackme.com/room/publickeycrypto) | easy |
+| 177 | [Cryptography Basics](https://tryhackme.com/room/cryptographybasics) | easy |
+| 178 | [Hashing Basics](https://tryhackme.com/room/hashingbasics) | easy |
+| 179 | [CAPA: The Basics](https://tryhackme.com/room/capabasics) | easy |
+| 180 | [Windows PowerShell](https://tryhackme.com/room/windowspowershell) | easy |
+| 181 | [FlareVM: Arsenal of Tools](https://tryhackme.com/room/flarevmarsenaloftools) | easy |
+| 182 | [REMnux: Getting Started](https://tryhackme.com/room/remnuxgettingstarted) | easy |
+| 183 | [Linux Shells](https://tryhackme.com/room/linuxshells) | easy |
+| 184 | [Insecure Randomness](https://tryhackme.com/room/insecurerandomness) | easy |
+| 185 | [Gobuster: The Basics](https://tryhackme.com/room/gobusterthebasics) | easy |
+| 186 | [Training Impact on Teams](https://tryhackme.com/room/training) | info |
+| 187 | [SQLMap: The Basics](https://tryhackme.com/room/sqlmapthebasics) | easy |
+| 188 | [Advent of Cyber 2024](https://tryhackme.com/room/adventofcyber2024) | easy |
+| 189 | [JavaScript Essentials](https://tryhackme.com/room/javascriptessentials) | easy |
+| 190 | [Web Application Basics](https://tryhackme.com/room/webapplicationbasics) | easy |
+| 191 | [SQL Fundamentals](https://tryhackme.com/room/sqlfundamentals) | easy |
+| 192 | [Shells Overview](https://tryhackme.com/room/shellsoverview) | easy |
+| 193 | [Breaking Crypto the Simple Way](https://tryhackme.com/room/breakingcryptothesimpleway) | easy |
+| 194 | [Erlang/OTP SSH: CVE-2025-32433](https://tryhackme.com/room/erlangotpsshcve202532433) | easy |
+| 195 | [Writing Pentest Reports](https://tryhackme.com/room/writingpentestreports) | easy |
+| 196 | [Cipher's Secret Message](https://tryhackme.com/room/hfb1cipherssecretmessage) | easy |
+| 197 | [Evil-GPT](https://tryhackme.com/room/hfb1evilgpt) | easy |
+| 198 | [Evil-GPT v2](https://tryhackme.com/room/hfb1evilgptv2) | easy |
+| 199 | [Roundcube: CVE-2025-49113](https://tryhackme.com/room/roundcubecve202549113) | easy |
+| 200 | [Security Analyst Intro](https://tryhackme.com/room/securityanalystintroda) | easy |
 | 201 | [Kali Machine](https://tryhackme.com/room/kali) | easy |
 | 202 | [tmux](https://tryhackme.com/room/rptmux) | easy |
 | 203 | [Hacking with PowerShell](https://tryhackme.com/room/powershell) | easy |
@@ -566,6 +566,7 @@
 | 366 | [After Hours](https://tryhackme.com/room/hh-afterhours-b090d1f0) | medium |
 | 367 | [The Guestbook](https://tryhackme.com/room/hh-theguestbook-0130ffaf) | medium |
 | 368 | [Management Wants a Word](https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41) | hard |
+| 369 | [Careers in Cyber](https://tryhackme.com/room/careersincybersnwtz) | easy |
 
 </details>
 <!-- THM_ROOMS_END -->
